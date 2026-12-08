@@ -48,6 +48,7 @@ const TokenPage: React.FC = () => {
             AMENDMENT_TEXT.noOffer,
             AMENDMENT_TEXT.noTrading,
             'menu labels, pop-up text and app listings that described file shares, dividend distribution or "regulatory compliant" tokens have been rewritten or removed.',
+            'unused code containing old offer wording removed.',
           ]}
         />
         {/* Hero Section */}

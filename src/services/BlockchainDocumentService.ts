@@ -1,7 +1,13 @@
 import CryptoJS from 'crypto-js';
 import { HandCashService, HandCashUser } from './HandCashService';
-import { StorageMethod } from '../components/EnhancedStorageModal';
 import BSVStorageService, { StorageQuote } from './BSVStorageService';
+
+export type StorageMethod =
+  | 'op_pushdata4'
+  | 'op_return'
+  | 'multisig_p2sh'
+  | 'nft_creation'
+  | 'file_shares';
 
 export interface DocumentData {
   id: string;
