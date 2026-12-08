@@ -165,8 +165,8 @@ const TokenPage: React.FC = () => {
                   <p className="price">2.5% fee</p>
                 </div>
                 <div className="stream featured">
-                  <h4>Share Trading</h4>
-                  <p>Secondary market for document shares</p>
+                  <del><h4>Share Trading</h4>
+                  <p>Secondary market for document shares</p></del> <AmendmentMark n={3} />
                   <p className="price">1.5% fee</p>
                 </div>
                 <div className="stream">
