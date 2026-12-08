@@ -1063,16 +1063,21 @@ const DocumentEditor: React.FC<DocumentEditorProps> = ({
 
       <div className="editor-container">
         {currentDocument?.metadata && (currentDocument.metadata as any).isPdf ? (
-          <iframe
-            src={(currentDocument.metadata as any).pdfUrl}
-            style={{
-              width: '100%',
-              height: '100%',
-              border: 'none',
-              backgroundColor: '#fff'
-            }}
-            title={currentDocument.title}
-          />
+          <div style={{ display: 'flex', flexDirection: 'column', width: '100%', height: '100%' }}>
+            <p style={{ margin: 0, padding: '6px 12px', fontSize: 12, color: '#bbb', background: '#1a1a1a' }}>
+              Describes protocol features for users&apos; own assets. It isn&apos;t an offer by bCorp, and bCorp pays no dividends.
+            </p>
+            <iframe
+              src={(currentDocument.metadata as any).pdfUrl}
+              style={{
+                width: '100%',
+                flex: 1,
+                border: 'none',
+                backgroundColor: '#fff'
+              }}
+              title={currentDocument.title}
+            />
+          </div>
         ) : (
           <QuillEditor
             content={quillContent || editorContent}
