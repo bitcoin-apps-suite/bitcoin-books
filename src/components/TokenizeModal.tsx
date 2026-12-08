@@ -31,7 +31,7 @@ const TOKENIZATION_PROTOCOLS = [
     name: 'STAS (Satoshi Token Asset Standard)',
     icon: '🎯',
     description: 'Simple and efficient token protocol for creating fungible and non-fungible tokens',
-    features: ['Low fees', 'Smart contract compatible', 'Regulatory compliant', 'Atomic swaps'],
+    features: ['Low fees', 'Smart contract compatible', 'Atomic swaps'],
     color: '#4CAF50'
   },
   {

@@ -1,5 +1,10 @@
 # Bitcoin Books - Academic Publishing & Decentralized Library Platform
 
+<a id="amendments"></a>
+> **Amendments**
+>
+> 1. Amendment 1, 8 Dec 2026: Bitcoin Books isn't regulated by any EU or UK regulator and isn't a securities platform.
+
 Bitcoin Books combines a comprehensive academic publishing platform with decentralized document storage, built on Bitcoin SV blockchain technology. The platform serves both individual users and academic institutions with secure, encrypted document management and a full-featured library management system.
 
 ## Platform Overview
@@ -17,7 +22,7 @@ Secure, encrypted document storage and editing for individual users.
 - **Academic Reputation System**: Tokenized reputation scoring for researchers
 - **Publication Lifecycle**: From submission to publication with blockchain verification
 - **Research Collaboration**: Multi-institutional research project management
-- **Regulatory Compliance**: Securities law compliant tokenization framework
+- ~~**Regulatory Compliance**: Securities law compliant tokenization framework~~ [[A1]](#amendments)
 
 ### Library Management (Koha Foundation)
 - **Cataloging & Circulation**: Professional library cataloging with MARC records
@@ -37,7 +42,7 @@ Secure, encrypted document storage and editing for individual users.
 - **Tokenized Research**: Academic publications as blockchain tokens
 - **Smart Contracts**: Automated revenue sharing for authors/reviewers
 - **Transparent Funding**: Immutable research funding records
-- **Court-Compliant**: Regulatory dissolution mechanisms
+- ~~**Court-Compliant**: Regulatory dissolution mechanisms~~ [[A1]](#amendments)
 
 ## Technology Stack
 

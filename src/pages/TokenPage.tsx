@@ -42,7 +42,14 @@ const TokenPage: React.FC = () => {
     <div className="App">
       <div className={`token-page ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
       <div className="token-container">
-        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+        <Amendments
+          items={[
+            AMENDMENT_TEXT.noDividends,
+            AMENDMENT_TEXT.noOffer,
+            AMENDMENT_TEXT.noTrading,
+            'menu labels, pop-up text and app listings that described file shares, dividend distribution or "regulatory compliant" tokens have been rewritten or removed.',
+          ]}
+        />
         {/* Hero Section */}
         <section className="token-hero">
           <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Writer <span style={{color: '#ffffff'}}>Token</span></h1>
