@@ -7,6 +7,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import TaskClaimModal from '../components/TaskClaimModal';
 import './BWriterContributionsPage.css';
 import Footer from '../components/Footer';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../components/Amendments';
 
 interface Contributor {
   login: string;
@@ -952,11 +953,12 @@ const BWriterContributionsPage: React.FC = () => {
 
           <div className="token-utility">
             <h3>$BWriter Token Utility</h3>
+            <Amendments items={[AMENDMENT_TEXT.noDividends]} />
             <ul>
               <li>Governance voting on platform features</li>
               <li>Premium feature access</li>
               <li>Reduced transaction fees</li>
-              <li>Revenue sharing from platform fees</li>
+              <li><del>Revenue sharing from platform fees</del> <AmendmentMark n={1} /></li>
               <li>Priority support and beta access</li>
               <li>NFT minting discounts</li>
             </ul>

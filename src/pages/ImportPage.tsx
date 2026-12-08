@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import './ImportPage.css';
 import ImportSourcesModal from '../components/ImportSourcesModal';
 import Footer from '../components/Footer';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../components/Amendments';
 
 const ImportPage: React.FC = () => {
   const [showImportModal, setShowImportModal] = useState(false);
@@ -157,6 +158,7 @@ const ImportPage: React.FC = () => {
         {/* How It Works */}
         <section id="how-it-works" className="import-how-section">
           <h2>How It Works</h2>
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noTrading]} />
           <div className="import-steps">
             <div className="import-step">
               <div className="import-step-number">1</div>
@@ -184,8 +186,8 @@ const ImportPage: React.FC = () => {
             <div className="import-step-connector"></div>
             <div className="import-step">
               <div className="import-step-number">5</div>
-              <h3>Issue Shares & Revenue Sharing</h3>
-              <p>Issue shares in your work, enable revenue sharing, and trade them on the Bitcoin Writer exchange</p>
+              <h3><del>Issue Shares & Revenue Sharing</del></h3>
+              <p><del>Issue shares in your work, enable revenue sharing, and trade them on the Bitcoin Writer exchange</del> <AmendmentMark n={1} /> <AmendmentMark n={2} /></p>
             </div>
           </div>
         </section>
