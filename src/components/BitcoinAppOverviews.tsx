@@ -140,8 +140,7 @@ const appConfigs = {
     features: [
       { icon: '📊', title: 'Share Issuance', description: 'Issue digital equity tokens' },
       { icon: '💹', title: 'Trading Engine', description: 'Built-in DEX for share trading' },
-      { icon: '🗳️', title: 'Voting Rights', description: 'On-chain governance voting' },
-      { icon: '💵', title: 'Dividends', description: 'Automatic dividend distribution' }
+      { icon: '🗳️', title: 'Voting Rights', description: 'On-chain governance voting' }
     ]
   },
   [BitcoinAppEvents.VIDEO]: {

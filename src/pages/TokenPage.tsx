@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './TokenPage.css';
 import Footer from '../components/Footer';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../components/Amendments';
 
 const TokenPage: React.FC = () => {
   const [devSidebarCollapsed, setDevSidebarCollapsed] = useState(() => {
@@ -41,6 +42,14 @@ const TokenPage: React.FC = () => {
     <div className="App">
       <div className={`token-page ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
       <div className="token-container">
+        <Amendments
+          items={[
+            AMENDMENT_TEXT.noDividends,
+            AMENDMENT_TEXT.noOffer,
+            AMENDMENT_TEXT.noTrading,
+            'menu labels, pop-up text and app listings that described file shares, dividend distribution or "regulatory compliant" tokens have been rewritten or removed.',
+          ]}
+        />
         {/* Hero Section */}
         <section className="token-hero">
           <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Writer <span style={{color: '#ffffff'}}>Token</span></h1>
@@ -91,11 +100,11 @@ const TokenPage: React.FC = () => {
                 who contribute meaningful code that gets merged into production
               </li>
               <li>
-                <strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
-                dividends to token holders from subscription revenues and exchange fees
+                <del><strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
+                dividends to token holders from subscription revenues and exchange fees</del> <AmendmentMark n={1} />
               </li>
               <li>
-                <strong>Contribution = Ownership:</strong> Build value, receive tokens, share in success
+                <del><strong>Contribution = Ownership:</strong> Build value, receive tokens, share in success</del> <AmendmentMark n={1} />
               </li>
               <li>
                 <strong>Transparent Allocation:</strong> All token grants are recorded on-chain via BSV
@@ -119,8 +128,8 @@ const TokenPage: React.FC = () => {
                 capital raising. $BWRITER tokens are rewards for contribution, not investment instruments
               </li>
               <li>
-                <strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
-                regulated equity shares separately from the token system
+                <del><strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
+                regulated equity shares separately from the token system</del> <AmendmentMark n={2} />
               </li>
             </ul>
           </div>
@@ -163,8 +172,8 @@ const TokenPage: React.FC = () => {
                   <p className="price">2.5% fee</p>
                 </div>
                 <div className="stream featured">
-                  <h4>Share Trading</h4>
-                  <p>Secondary market for document shares</p>
+                  <del><h4>Share Trading</h4>
+                  <p>Secondary market for document shares</p></del> <AmendmentMark n={3} />
                   <p className="price">1.5% fee</p>
                 </div>
                 <div className="stream">
@@ -187,7 +196,7 @@ const TokenPage: React.FC = () => {
                   <span className="arrow">→</span>
                 </div>
                 <div className="flow-item">
-                  <span>Dividends to $BWRITER holders</span>
+                  <del><span>Dividends to $BWRITER holders</span></del> <AmendmentMark n={1} />
                   <span className="arrow">→</span>
                 </div>
                 <div className="flow-item">
@@ -195,8 +204,8 @@ const TokenPage: React.FC = () => {
                 </div>
               </div>
               <p style={{textAlign: 'center', marginTop: '20px', fontSize: '14px', color: 'rgba(255, 255, 255, 0.6)'}}>
-                The Bitcoin Writer Exchange enables creators to tokenize, sell shares, and trade their work,
-                generating platform fees that contribute to the ecosystem's sustainability.
+                <del>The Bitcoin Writer Exchange enables creators to tokenize, sell shares, and trade their work,
+                generating platform fees that contribute to the ecosystem's sustainability.</del> <AmendmentMark n={1} />
               </p>
             </div>
           </div>
@@ -273,19 +282,19 @@ const TokenPage: React.FC = () => {
           <h2>Legal & Regulatory Notice</h2>
           <div className="legal-content">
             <p>
-              <strong>Revenue Sharing Model:</strong> The $BWRITER token is designed to enable revenue 
+              <del><strong>Revenue Sharing Model:</strong> The $BWRITER token is designed to enable revenue 
               sharing with contributors through dividend distributions. Token holders may receive dividends 
-              based on platform revenues from subscriptions and exchange fees.
+              based on platform revenues from subscriptions and exchange fees.</del> <AmendmentMark n={1} />
             </p>
             <p>
-              <strong>Trading & Liquidity:</strong> The $BWRITER token is intended to be freely tradable 
+              <del><strong>Trading & Liquidity:</strong> The $BWRITER token is intended to be freely tradable 
               on the Bitcoin Writer Exchange and associated platforms. We encourage an active secondary 
-              market to provide liquidity and price discovery for contributors' work.
+              market to provide liquidity and price discovery for contributors' work.</del> <AmendmentMark n={3} />
             </p>
             <p>
-              <strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
+              <del><strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
               tokens as a fundraising mechanism. These tokens will represent participation in the platform's 
-              success and may be offered through appropriate channels.
+              success and may be offered through appropriate channels.</del> <AmendmentMark n={2} />
             </p>
             <p>
               By participating in the token ecosystem, you acknowledge that token allocation is discretionary, 

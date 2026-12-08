@@ -672,7 +672,7 @@ function App() {
                             🎨 Save as Bitcoin OS Asset
                           </button>
                           <button className="mobile-menu-item">
-                            📈 Issue File Shares
+                            📈 Issue File Tokens
                           </button>
                         </div>
 
